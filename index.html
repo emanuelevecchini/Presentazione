@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progetto Innovazione Digitale</title>
+    <style>
+        /* Sfondo Blu Scuro Regale */
+        body {
+            background-color: #000d1a; /* Un blu ancora più profondo */
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* Effetto Shimmer Dorato sul Titolo */
+        .shimmer-title {
+            font-size: clamp(2rem, 8vw, 3.5rem); /* Si adatta allo schermo */
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 50px;
+            background: linear-gradient(
+                to right, 
+                #bf953f 20%, 
+                #fcf6ba 40%, 
+                #b38728 60%, 
+                #fcf6ba 80%, 
+                #bf953f 100%
+            );
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: shine 4s linear infinite;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        /* Il Quadrante Centrale */
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(191, 149, 63, 0.4);
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(12px);
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            max-width: 90%;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            border-color: #fcf6ba;
+            box-shadow: 0 25px 60px rgba(191, 149, 63, 0.2);
+        }
+
+        /* Il Link di Download */
+        .download-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #fcf6ba;
+            gap: 20px;
+        }
+
+        .icon-box {
+            font-size: 4rem;
+            filter: drop-shadow(0 0 10px rgba(191, 149, 63, 0.5));
+            transition: transform 0.3s ease;
+        }
+
+        .download-link:hover .icon-box {
+            transform: translateY(-10px);
+        }
+
+        .btn-text {
+            border: 2px solid #bf953f;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .btn-text:hover {
+            background-color: #bf953f;
+            color: #000d1a;
+            box-shadow: 0 0 20px #bf953f;
+        }
+
+        /* Footer discreto */
+        .footer-info {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="shimmer-title">Progetto Innovazione Digitale</h1>
+
+    <div class="card">
+        <a href="Presentazione.pptx" download="Presentazione_Innovazione_Digitale" class="download-link">
+            <div class="icon-box">📊</div>
+            <span class="btn-text">SCARICA POWERPOINT</span>
+        </a>
+        <p class="footer-info">Clicca sull'icona o sul pulsante per avviare il download</p>
+    </div>
+
+</body>
+</html>
